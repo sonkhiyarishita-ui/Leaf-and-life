@@ -1,0 +1,397 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Leaf & Life | Bring Nature Home</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f8f0;
+    color: #263b2b;
+}
+
+/* HEADER */
+header {
+    background: #174b32;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #b8e6a5;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 480px;
+    background: linear-gradient(
+        rgba(15, 50, 30, 0.65),
+        rgba(15, 50, 30, 0.65)
+    ),
+    url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1600')
+    center/cover;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #b4d99a;
+    color: #174b32;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+/* GENERAL SECTIONS */
+section {
+    padding: 65px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    color: #174b32;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #647567;
+    margin-bottom: 35px;
+}
+
+/* PLANT COLLECTION */
+.plant-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.plant-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.plant-card:hover {
+    transform: translateY(-8px);
+}
+
+.plant-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.plant-card h3 {
+    margin: 17px 0 10px;
+    color: #174b32;
+}
+
+.plant-card p {
+    color: #647567;
+    padding: 0 15px;
+    line-height: 1.5;
+}
+
+.price {
+    color: #267345;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+/* ABOUT SECTION */
+.about {
+    background: #e4eedc;
+    text-align: center;
+}
+
+.about p {
+    max-width: 750px;
+    margin: 20px auto;
+    line-height: 1.8;
+    color: #506454;
+    font-size: 17px;
+}
+
+/* FEATURES */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    text-align: center;
+}
+
+.feature {
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.feature h3 {
+    color: #174b32;
+    margin: 12px;
+}
+
+/* CONTACT */
+.contact {
+    background: #174b32;
+    color: white;
+    text-align: center;
+}
+
+.contact h2 {
+    color: white;
+}
+
+.contact p {
+    margin: 15px;
+}
+
+/* FOOTER */
+footer {
+    background: #103522;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">🌿 Leaf & Life</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#plants">Plants</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Leaf & Life</h1>
+
+        <p>
+            Bring Nature Into Your Home.
+            Discover beautiful indoor and outdoor plants.
+            Make your home greener, fresher and happier
+            with our amazing collection of plants.
+        </p>
+
+        <a href="#plants" class="btn">Explore Plants</a>
+    </div>
+</section>
+
+<!-- PLANTS SECTION -->
+<section id="plants">
+
+    <h2 class="section-title">Our Beautiful Plants</h2>
+
+    <p class="subtitle">
+        Find the perfect green companion for your space.
+    </p>
+
+    <div class="plant-container">
+
+        <div class="plant-card">
+            <img src="https://images.unsplash.com/photo-1614594975525-e45190c55d0b?w=600" alt="Snake Plant">
+
+            <h3>Snake Plant</h3>
+
+            <p>Easy to maintain and perfect for indoor spaces.</p>
+
+            <div class="price">₹499</div>
+        </div>
+
+        <div class="plant-card">
+            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=600" alt="Money Plant">
+
+            <h3>Money Plant</h3>
+
+            <p>A beautiful green plant for your home.</p>
+
+            <div class="price">₹299</div>
+        </div>
+
+        <div class="plant-card">
+            <img src="https://images.unsplash.com/photo-1593691509543-c55fb32e5cee?w=600" alt="Monstera Plant">
+
+            <h3>Monstera</h3>
+
+            <p>A stylish tropical plant with beautiful leaves.</p>
+
+            <div class="price">₹799</div>
+        </div>
+
+        <div class="plant-card">
+            <img src="https://images.unsplash.com/photo-1459156212016-c812468e2115?w=600" alt="Succulent">
+
+            <h3>Succulent</h3>
+
+            <p>Small, cute and perfect for your desk.</p>
+
+            <div class="price">₹199</div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+
+    <h2 class="section-title">About Leaf & Life</h2>
+
+    <p>
+        Welcome to Leaf & Life, your destination for beautiful
+        plants and natural living. We believe that plants make
+        every space more peaceful, healthy and beautiful.
+
+        Our mission is to help everyone bring a little piece
+        of nature into their lives. From indoor plants to
+        beautiful decorative greens, we make green living
+        simple and enjoyable.
+    </p>
+
+</section>
+
+<!-- WHY CHOOSE US -->
+<section>
+
+    <h2 class="section-title">Why Choose Us?</h2>
+
+    <p class="subtitle">
+        We make your plant shopping experience special.
+    </p>
+
+    <div class="features">
+
+        <div class="feature">
+            <h1>🌱</h1>
+            <h3>Fresh Plants</h3>
+            <p>Healthy and beautiful plants.</p>
+        </div>
+
+        <div class="feature">
+            <h1>🚚</h1>
+            <h3>Fast Delivery</h3>
+            <p>Plants delivered to your doorstep.</p>
+        </div>
+
+        <div class="feature">
+            <h1>💚</h1>
+            <h3>Plant Care</h3>
+            <p>Helpful tips for growing plants.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Let's Connect!</h2>
+
+    <p>Want to make your home greener? Get in touch with us.</p>
+
+    <p>Email: leafandlife@example.com</p>
+
+    <p>Phone: +91 9876543210</p>
+
+    <a href="mailto:leafandlife@example.com" class="btn">
+        Contact Us
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Leaf & Life | Grow Green, Live Clean 🌿</p>
+</footer>
+
+</body>
+</html>
